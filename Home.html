@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="wpOceans">
+    <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png">
+    <title>Perfect Choice | Digital Printing Solutions</title>
+    <link href="assets/css/themify-icons.css" rel="stylesheet">
+    <link href="assets/css/flaticon.css" rel="stylesheet">
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/animate.css" rel="stylesheet">
+    <link href="assets/css/owl.carousel.css" rel="stylesheet">
+    <link href="assets/css/owl.theme.css" rel="stylesheet">
+    <link href="assets/css/slick.css" rel="stylesheet">
+    <link href="assets/css/slick-theme.css" rel="stylesheet">
+    <link href="assets/css/swiper.min.css" rel="stylesheet">
+    <link href="assets/css/owl.transitions.css" rel="stylesheet">
+    <link href="assets/css/jquery.fancybox.css" rel="stylesheet">
+    <link href="assets/css/odometer-theme-default.css" rel="stylesheet">
+    <link href="assets/sass/style.css" rel="stylesheet">
+    <link href="assets/css/perfect-choice.css" rel="stylesheet">
+    <style>
+        .home-page-header .wpo-site-header,
+        .home-page-header .navigation {
+            background-color: #fff;
+        }
+        .home-page-header .wpo-site-header {
+            position: relative;
+        }
+        .home-banner {
+            background: #08192d;
+        }
+        .home-banner .carousel-item {
+            height: max(23rem, 47.0625vw);
+        }
+        .home-banner .carousel-item img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center top;
+        }
+        .home-banner .home-banner__featured img {
+            object-fit: cover;
+            object-position: 58% center;
+        }
+        .home-banner__featured::before {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, rgba(8, 25, 45, .94), rgba(8, 25, 45, .72) 38%, rgba(8, 25, 45, .16) 80%);
+            content: "";
+        }
+        .home-banner__content {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            padding-block: 1rem 4rem;
+        }
+        .home-banner__content h1 {
+            margin: 0 0 1rem;
+            color: #fff;
+            font-size: clamp(2.25rem, 6.5vw, 7rem);
+            font-weight: 700;
+            line-height: 1;
+        }
+        .home-banner__content h1 span {
+            display: block;
+            color: #bae900;
+        }
+        .home-banner__content p {
+            max-width: 32rem;
+            margin-bottom: 1.25rem;
+            color: #fff;
+            font-size: clamp(1rem, 1.65vw, 1.25rem);
+            font-weight: 600;
+        }
+        .home-banner__about {
+            display: inline-grid;
+            width: 3rem;
+            height: 3rem;
+            place-items: center;
+            border-radius: 50%;
+            background: #bae900;
+            color: #08192d;
+        }
+        .home-banner__about:hover {
+            background: #fff;
+            color: #08192d;
+        }
+        .home-banner .carousel-control-prev,
+        .home-banner .carousel-control-next {
+            inset: auto auto 1rem 1rem;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            background: #08192d;
+            opacity: 1;
+        }
+        .home-banner .carousel-control-next {
+            left: 4rem;
+        }
+        .home-banner__project::before {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 64%;
+            height: 51%;
+            background: linear-gradient(to top, #08192d 86%, transparent);
+            mask-image: linear-gradient(to right, #000 76%, transparent);
+            content: "";
+        }
+        .home-banner__project-caption {
+            position: absolute;
+            right: 48%;
+            bottom: 12%;
+            left: 9%;
+            color: #fff;
+        }
+        .home-banner__project-caption h2 {
+            margin: 0 0 .75rem;
+            color: inherit;
+            font-size: clamp(1.5rem, 3.2vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.05;
+        }
+        .home-banner__project-details {
+            display: flex;
+            align-items: center;
+            gap: .75rem;
+        }
+        .home-banner__project-details p {
+            margin: 0;
+            color: inherit;
+            font-size: clamp(.875rem, 1.12vw, 1.125rem);
+            line-height: 1.4;
+        }
+        .home-banner__service-link {
+            display: inline-grid;
+            flex: 0 0 auto;
+            width: clamp(2.75rem, 5vw, 4.5rem);
+            aspect-ratio: 1;
+            place-items: center;
+            border-radius: 50%;
+            background: #e65332;
+            color: #fff;
+        }
+        .home-banner__service-link:hover,
+        .home-banner__service-link:focus-visible {
+            background: #fff;
+            color: #08192d;
+        }
+        @media (max-width: 767px) {
+            .home-banner__featured::before {
+                background: rgba(8, 25, 45, .72);
+            }
+            .home-banner .carousel-item {
+                height: max(23rem, calc(27.5vw + 12rem));
+            }
+            .home-banner .home-banner__project img {
+                height: 27.5vw;
+                object-fit: cover;
+            }
+            .home-banner__project::before {
+                display: none;
+            }
+            .home-banner__project-caption {
+                position: static;
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- start page-wrapper -->
+
+
+    <!-- start preloader -->
+    <div class="preloader">
+        <div class="vertical-centered-box">
+            <div class="content">
+                <div class="loader-circle"></div>
+                <div class="loader-line-mask">
+                    <div class="loader-line"></div>
+                </div>
+                <img src="assets/images/preloader.png" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- end preloader -->
+
+    <!--  cursor style -->
+    <div class="cursor"></div>
+
+
+    <!-- Start header -->
+    <header id="header" class="home-page-header">
+        <div class="wpo-site-header wpo-site-header-s3">
+            <nav class="navigation navbar navbar-expand-lg navbar-light">
+                <div class="container-fluid">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-lg-1 col-md-3 col-3 d-lg-none dl-block">
+                            <div class="mobail-menu">
+                                <button type="button" class="navbar-toggler open-btn">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar first-angle"></span>
+                                    <span class="icon-bar middle-angle"></span>
+                                    <span class="icon-bar last-angle"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-5 col-6">
+                            <div class="navbar-header">
+                                <a class="navbar-brand" href="Home.html"><span class="perfect-choice-logo" role="img" aria-label="Perfect Choice — Stand, Fabrication, Events"></span></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-md-1 col-1">
+                            <div id="navbar" class="collapse navbar-collapse navigation-holder">
+                                <button class="menu-close"><i class="ti-close"></i></button>
+                                <ul class="nav navbar-nav mb-2 mb-lg-0">
+                                    <li><a href="Home.html"><span>Home</span></a></li>
+                                    <li><a href="about.html">About </a>
+                                    </li>
+                                    <li><a href="service.html">Services</a></li>
+                                    <li><a href="project.html">Portfolio</a></li>
+                                    <li class="menu-item-has-children">
+                                        <a href="#">Blog </a>
+                                        <ul class="sub-menu">
+                                            <li><a href="blog.html">Print guides</a></li>
+                                            <li><a href="blog-left-sidebar.html">Guides with left sidebar</a>
+                                            </li>
+                                            <li><a href="blog-fullwidth.html">Full-width guides</a></li>
+                                            <li><a href="blog-single.html">Sample article </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="contact.html">Contact Us</a></li>
+                                </ul>
+
+                            </div>
+                            <!-- end of nav-collapse -->
+                        </div>
+                        <div class="col-lg-5 col-md-3 col-2">
+                            <div class="header-right">
+                                <span class="location">Print, signage &amp; events</span>
+                                <div class="close-form">
+                                    <a class="theme-btn" href="contact.html"><span> Contact us</span>
+                                        <i class="ti-arrow-top-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- end of container -->
+            </nav>
+        </div>
+    </header>
+    <!-- end of header -->
+
+
+    <div id="home-banner" class="home-banner carousel slide" role="region" aria-label="Homepage banner">
+        <div class="carousel-inner">
+            <div class="carousel-item home-banner__featured active" data-bs-interval="9000">
+                <img src="assets/images/slider/home-featured.webp" width="2560" height="1204" fetchpriority="high"
+                    alt="Illustration of children, Dubai's skyline, a robot and a rocket">
+                <div class="home-banner__content container">
+                    <h1>Print that <span>brings brands to life</span></h1>
+                    <p>Digital printing, signage and branded displays for businesses, retail spaces and events.</p>
+                    <a href="about.html" class="home-banner__about" aria-label="About our agency">
+                        <i class="ti-arrow-top-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="carousel-item home-banner__project" data-bs-interval="4000">
+                <img src="assets/images/slider/gulf-giants-packaging.jpg" width="1600" height="753"
+                    alt="Gulf Giants Season 3 Squad Edition gift box and branded merchandise">
+                <div class="home-banner__project-caption">
+                    <h2>Gulf Giants Season 3 Packaging</h2>
+                    <div class="home-banner__project-details">
+                        <a href="service.html#event-retail-printing" class="home-banner__service-link"
+                            aria-label="Explore packaging printing services">
+                            <i class="ti-arrow-top-right" aria-hidden="true"></i>
+                        </a>
+                        <p>The Gulf Giants Squad Edition players’ gift box for the UAE cricket league.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item home-banner__project" data-bs-interval="4000">
+                <img src="assets/images/slider/uae-national-day.jpg" width="1600" height="753"
+                    alt="Exhibition displays and graphics for the UAE National Day event">
+                <div class="home-banner__project-caption">
+                    <h2>UAE National Day Event</h2>
+                    <div class="home-banner__project-details">
+                        <a href="service.html#event-retail-printing" class="home-banner__service-link"
+                            aria-label="Explore event graphics and printing services">
+                            <i class="ti-arrow-top-right" aria-hidden="true"></i>
+                        </a>
+                        <p>Exhibition displays for the Knowledge Fund’s 55th UAE National Day celebration.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#home-banner" data-bs-slide="prev" hidden>
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous image</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#home-banner" data-bs-slide="next" hidden>
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next image</span>
+        </button>
+    </div>
+
+    <!-- Start about -->
+    <section class="about-section-s3 section-padding">
+        <div class="container">
+            <div class="wraper">
+                <div class="top-content">
+                    <div class="left">
+                        <div class="left-content">
+                            <i class="ti-arrow-top-right"></i>
+                            <p class="poort-text poort-in-right">From the first proof to the finished piece.</p>
+                            <h3>Print<span> &amp; display</span></h3>
+                        </div>
+                        <img src="assets/images/ab-arrow.png" alt="">
+                    </div>
+                    <div class="right poort-text poort-in-right">
+                        <h2>Make your brand <span>stand out in print.</span></h2>
+                    </div>
+                </div>
+                <div class="bottom-content">
+                    <p class="poort-text poort-in-right">Perfect Choice brings your designs into the spaces people see and use, from product packaging and window vinyl to exhibition graphics and signs.</p>
+                    <a href="contact.html" class="theme-btn"><span class="rolling-text">Contact us</span>
+                        <i class="ti-arrow-top-right"></i></a>
+                </div>
+                <div class="funfact-wrap">
+                    <div class="item">
+                        <h2>Print</h2>
+                        <p>Business cards, brochures and packaging</p>
+                    </div>
+                    <div class="item">
+                        <h2>Display</h2>
+                        <p>Banners, window graphics and event signage</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start section image -->
+    <div class="section-image new_img-animet">
+        <img class="preview-photo preview-photo--wide" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async" data-speed="0.8">
+    </div>
+
+    <!-- Digital printing services -->
+    <section id="service-details" class="print-services section-padding">
+        <div class="container">
+            <div class="print-services__header">
+                <div>
+                    <h2>Digital Printing Solutions</h2>
+                    <p>Print for everyday business, retail displays and events. Choose a category to explore the options.</p>
+                </div>
+                <a href="service.html" class="theme-btn">View all services <i class="ti-arrow-top-right" aria-hidden="true"></i></a>
+            </div>
+            <div class="print-services__grid">
+                <article class="print-services__group">
+                    <img class="preview-photo preview-photo--service" src="assets/images/slider/home-featured.webp" alt="Illustration featuring the Dubai skyline, a robot and a rocket" loading="lazy" decoding="async">
+                    <h3><a href="service.html#paper-printing">Business &amp; Paper Printing</a></h3>
+                    <p>Business cards, brochures, flyers and booklets.</p>
+                </article>
+                <article class="print-services__group">
+                    <img class="preview-photo preview-photo--service" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async">
+                    <h3><a href="service.html#banners-signage">Banners &amp; Signage</a></h3>
+                    <p>Large-format prints, banners and illuminated signage.</p>
+                </article>
+                <article class="print-services__group">
+                    <img class="preview-photo preview-photo--service" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async">
+                    <h3><a href="service.html#surface-graphics">Vinyl &amp; Surface Graphics</a></h3>
+                    <p>Vinyl, labels, window graphics and wallpapers.</p>
+                </article>
+                <article class="print-services__group">
+                    <img class="preview-photo preview-photo--service" src="assets/images/slider/gulf-giants-packaging.jpg" alt="Gulf Giants Squad Edition gift box and merchandise" loading="lazy" decoding="async">
+                    <h3><a href="service.html#event-retail-printing">Event, Retail &amp; Custom Printing</a></h3>
+                    <p>Event graphics, displays, packaging and personalized print.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start project -->
+    <section class="project-section-s3 section-padding pt-0">
+        <div class="container">
+            <div class="title">
+                <div class="left">
+                    <div class="left-content">
+                        <div class="splittext-line">
+                            <h2>Selected Work</h2>
+                        </div>
+                    </div>
+                    <img class="scroll-text-animation" data-animation="fade_from_bottom"
+                        src="assets/images/ab-arrow.png" alt="">
+                </div>
+                <div class="right poort-text poort-in-right">
+                    <h3>A closer look at <span>packaging and event graphics.</span></h3>
+                </div>
+            </div>
+        </div>
+        <div class="project-wrapper">
+            <div class="swiper project-slider-active">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="project.html#project-details">
+                            <div class="project-box">
+                                <img class="preview-photo preview-photo--gallery" src="assets/images/slider/gulf-giants-packaging.jpg" alt="Gulf Giants Squad Edition gift box and merchandise" loading="lazy" decoding="async">
+                                <img class="preview-photo preview-photo--gallery" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="project.html#project-details">
+                            <div class="project-box">
+                                <img class="preview-photo preview-photo--gallery" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async">
+                                <img class="preview-photo preview-photo--gallery" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="project.html#project-details">
+                            <div class="project-box">
+                                <img class="preview-photo preview-photo--gallery" src="assets/images/slider/home-featured.webp" alt="Illustration featuring the Dubai skyline, a robot and a rocket" loading="lazy" decoding="async">
+                                <img class="preview-photo preview-photo--gallery" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="project.html#project-details">
+                            <div class="project-box">
+                                <img class="preview-photo preview-photo--gallery" src="assets/images/slider/gulf-giants-packaging.jpg" alt="Gulf Giants Squad Edition gift box and merchandise" loading="lazy" decoding="async">
+                                <img class="preview-photo preview-photo--gallery" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper s2 project-slider-active" dir="rtl">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="project.html#project-details">
+                            <div class="project-box">
+                                <img class="preview-photo preview-photo--gallery-wide" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async">
+                                <img class="preview-photo preview-photo--gallery-wide" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="project.html#project-details">
+                            <div class="project-box">
+                                <img class="preview-photo preview-photo--gallery-wide" src="assets/images/slider/home-featured.webp" alt="Illustration featuring the Dubai skyline, a robot and a rocket" loading="lazy" decoding="async">
+                                <img class="preview-photo preview-photo--gallery-wide" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="project.html#project-details">
+                            <div class="project-box">
+                                <img class="preview-photo preview-photo--gallery-wide" src="assets/images/slider/gulf-giants-packaging.jpg" alt="Gulf Giants Squad Edition gift box and merchandise" loading="lazy" decoding="async">
+                                <img class="preview-photo preview-photo--gallery-wide" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="project.html#project-details">
+                            <div class="project-box">
+                                <img class="preview-photo preview-photo--gallery-wide" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async">
+                                <img class="preview-photo preview-photo--gallery-wide" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--start partners -->
+    <section class="partners-section-s2 ">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12">
+                    <div class="title scroll-text-animation" data-animation="fade_from_bottom">
+                        <h2>Client <span>logo preview</span></h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row scroll-text-animation" data-animation="fade_from_bottom">
+                <div class="col col-xs-12">
+                    <div class="partner-grids clearfix">
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="grid">
+                            <img class="preview-photo preview-photo--partner" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===========start award section ====================--->
+    <section class="award-section-s3 section-padding">
+        <div class="swiper project-slider-active">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="awward-item item">
+                        <div class="text">
+                            <span>PRINT APPLICATION</span>
+                            <h2><a href="service.html#event-retail-printing">Presentation packaging</a></h2>
+                        </div>
+                        <a href="#"><i class="ti-arrow-top-right"></i></a>
+                        <div class="image-item">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="awward-item item ">
+                        <div class="text">
+                            <span>EVENT APPLICATION</span>
+                            <h2><a href="service.html#event-retail-printing">Exhibition graphics</a></h2>
+                        </div>
+                        <a href="#"><i class="ti-arrow-top-right"></i></a>
+                        <div class="image-item">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="awward-item item ">
+                        <div class="text">
+                            <span>RETAIL APPLICATION</span>
+                            <h2><a href="service.html#surface-graphics">Window graphics</a></h2>
+                        </div>
+                        <a href="#"><i class="ti-arrow-top-right"></i></a>
+                        <div class="image-item">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="awward-item item">
+                        <div class="text">
+                            <span>DISPLAY APPLICATION</span>
+                            <h2><a href="service.html#banners-signage">Large-format signage</a></h2>
+                        </div>
+                        <a href="#"><i class="ti-arrow-top-right"></i></a>
+                        <div class="image-item">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="awward-item item active">
+                        <div class="text">
+                            <span>GRAPHICS APPLICATION</span>
+                            <h2><a href="service.html#surface-graphics">Wall graphics</a></h2>
+                        </div>
+                        <a href="#"><i class="ti-arrow-top-right"></i></a>
+                        <div class="image-item">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="awward-item item ">
+                        <div class="text">
+                            <span>BUSINESS APPLICATION</span>
+                            <h2><a href="service.html#paper-printing">Business stationery</a></h2>
+                        </div>
+                        <a href="#"><i class="ti-arrow-top-right"></i></a>
+                        <div class="image-item">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========== start team section =================--->
+    <section class="team-section-s3 section-padding">
+        <div class="container">
+            <div class="title">
+                <h3>Meet the <span>project team</span></h3>
+                <a href="contact.html" class="theme-btn"><span class="rolling-text">Contact us</span>
+                    <i class="ti-arrow-top-right"></i></a>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="team-card awward-item item">
+                        <div class="image">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="text">
+                            <h2><a href="team-single.html">Artwork &amp; Prepress</a></h2>
+                            <span>File setup and proofs</span>
+                        </div>
+                        <div class="icon">
+                            <a href="team-single.html">Team profile <i class="ti-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-card awward-item item active">
+                        <div class="image">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="text">
+                            <h2><a href="team-single.html">Production</a></h2>
+                            <span>Materials and finishing</span>
+                        </div>
+                        <div class="icon">
+                            <a href="team-single.html">Team profile <i class="ti-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-card awward-item item">
+                        <div class="image">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="text">
+                            <h2><a href="team-single.html">Project Coordination</a></h2>
+                            <span>Quotes and scheduling</span>
+                        </div>
+                        <div class="icon">
+                            <a href="team-single.html">Team profile <i class="ti-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-card awward-item item">
+                        <div class="image">
+                            <img class="preview-photo preview-photo--portrait" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="text">
+                            <h2><a href="team-single.html">Installation</a></h2>
+                            <span>On-site graphics and displays</span>
+                        </div>
+                        <div class="icon">
+                            <a href="team-single.html">Team profile <i class="ti-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start work and marquee-text -->
+    <div class="work-and-marquee-text">
+        <section class="marquee-section-s4">
+            <div class="marquee_container">
+                <div class="marquee">
+                    <h2><span>digital printing<img src="assets/images/cube.svg" alt=""></span> <span>large format printing<img src="assets/images/cube.svg" alt=""></span></h2>
+                </div>
+                <div class="marquee">
+                    <h2> <span>event graphics<img src="assets/images/cube.svg" alt=""></span> <span>signage prints<img
+                                src="assets/images/cube.svg" alt=""></span></h2>
+                </div>
+            </div>
+        </section>
+
+        <section class="work-section section-padding">
+            <div class="container">
+                <div class="title">
+                    <h3>How your <span>print project works</span></h3>
+                    <a href="contact.html" class="theme-btn"><span class="rolling-text">Contact us</span>
+                        <i class="ti-arrow-top-right"></i></a>
+                </div>
+                <div class="row g-0">
+                    <div class="col col-lg-3 col-md-6 col-12 scroll-text-animation" data-animation="fade_from_bottom">
+                        <div class="item awward-item">
+                            <img src="assets/images/work/1.svg" alt="">
+                            <h2>Share your brief</h2>
+                            <p>Tell us the size, quantity and where the print will be used.</p>
+                            <span>1</span>
+                        </div>
+                    </div>
+                    <div class="col col-lg-3 col-md-6 col-12 scroll-text-animation" data-animation="fade_from_bottom">
+                        <div class="item awward-item active">
+                            <img src="assets/images/work/2.svg" alt="">
+                            <h2>Choose materials</h2>
+                            <p>Choose a stock, finish or display format that suits the job.</p>
+                            <span>2</span>
+                        </div>
+                    </div>
+                    <div class="col col-lg-3 col-md-6 col-12 scroll-text-animation" data-animation="fade_from_bottom">
+                        <div class="item awward-item">
+                            <img src="assets/images/work/3.svg" alt="">
+                            <h2>Review the proof</h2>
+                            <p>Check the layout, colour and dimensions before production.</p>
+                            <span>3</span>
+                        </div>
+                    </div>
+                    <div class="col col-lg-3 col-md-6 col-12 scroll-text-animation" data-animation="fade_from_bottom">
+                        <div class="item awward-item">
+                            <img src="assets/images/work/4.svg" alt="">
+                            <h2>Print and prepare</h2>
+                            <p>We produce and finish the pieces for delivery or installation.</p>
+                            <span>4</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Start testimonial -->
+    <section class="testimonial-section-s2 section-padding">
+        <div class="container">
+            <div class="row align-items-center scroll-text-animation" data-animation="fade_from_bottom">
+                <div class="col-lg-5 col-12">
+                    <div class="testimonial-left">
+                        <div class="image-1" style="mask-image: url(./assets/images/testimonial/redius-1.png); -webkit-mask-image:
+                            url(./assets/images/testimonial/redius-1.png);">
+                            <img class="preview-photo preview-photo--thumbnail" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="image-2" style="mask-image: url(./assets/images/testimonial/redius-2.png); -webkit-mask-image:
+                            url(./assets/images/testimonial/redius-2.png);">
+                            <img class="preview-photo preview-photo--thumbnail" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="image-3" style="mask-image: url(./assets/images/testimonial/redius-3.png); -webkit-mask-image:
+                            url(./assets/images/testimonial/redius-3.png);">
+                            <img class="preview-photo preview-photo--thumbnail" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="image-4" style="mask-image: url(./assets/images/testimonial/redius-4.png); -webkit-mask-image:
+                            url(./assets/images/testimonial/redius-4.png);">
+                            <img class="preview-photo preview-photo--thumbnail" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 col-12">
+                    <div class="testimonial-right">
+                        <div class="title">
+                            <h2>What clients <span>might say</span></h2>
+                        </div>
+                        <div class="testimonial-slider testimonial-slider-s2">
+                            <div class="item">
+                                <p>“The box and inserts felt like one set. The artwork stayed consistent from the lid to the smallest label.”</p>
+                                <ul>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                </ul>
+                                <div class="author">
+                                    <div class="image">
+                                        <img class="preview-photo preview-photo--thumbnail" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="text">
+                                        <h4>Sample packaging client</h4>
+                                        <span>ThemeForest Exclusive</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <p>“We used the same colours and type across the entrance signs, display walls and printed handouts.”</p>
+                                <ul>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                    <li>
+                                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                            <path
+                                                d="M10.4151 0L13.775 6.32631L20.83 7.56695L15.8517 12.7175L16.8519 19.8105L10.4151 16.6674L3.97819 19.8105L4.97838 12.7175L0 7.56695L7.05499 6.32631L10.4151 0Z"
+                                                fill="#FD5B38" />
+                                        </svg>
+                                    </li>
+                                </ul>
+                                <div class="author">
+                                    <div class="image">
+                                        <img class="preview-photo preview-photo--thumbnail" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="text">
+                                        <h4>Sample event client</h4>
+                                        <span>ThemeForest Exclusive</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start blog -->
+    <section class="blog-section-s3 section-padding">
+        <div class="container">
+            <div class="title">
+                <h3>Ideas for your <span>next print project</span></h3>
+                <a href="contact.html" class="theme-btn"><span class="rolling-text">Contact us</span>
+                    <i class="ti-arrow-top-right"></i></a>
+            </div>
+            <div class="row scroll-text-animation" data-animation="fade_from_bottom">
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="blog-card">
+                        <div class="image">
+                            <img class="preview-photo preview-photo--story" src="assets/images/slider/gulf-giants-packaging.jpg" alt="Gulf Giants Squad Edition gift box and merchandise" loading="lazy" decoding="async">
+                            <img class="preview-photo preview-photo--story" src="assets/images/slider/gulf-giants-packaging.jpg" alt="" loading="lazy" decoding="async">
+                            <a href="blog-single.html">
+                                <i class="ti-arrow-top-right"></i></a>
+                        </div>
+                        <div class="content">
+                            <span>News V2 / December 12, 2022</span>
+                            <h3><a href="blog-single.html#packaging-brief">How to brief a packaging print project</a></h3>
+                            <a href="blog-single.html"> <span class="rolling-text">read more</span>
+                                <i class="ti-arrow-top-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="blog-card">
+                        <div class="image">
+                            <img class="preview-photo preview-photo--story" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async">
+                            <img class="preview-photo preview-photo--story" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                            <a href="blog-single.html">
+                                <i class="ti-arrow-top-right"></i></a>
+                        </div>
+                        <div class="content">
+                            <span>News V2 / December 12, 2022</span>
+                            <h3><a href="blog-single.html#exhibition-graphics">Planning graphics for an exhibition</a></h3>
+                            <a href="blog-single.html"> <span class="rolling-text">read more</span>
+                                <i class="ti-arrow-top-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="blog-card">
+                        <div class="image">
+                            <img class="preview-photo preview-photo--story" src="assets/images/slider/home-featured.webp" alt="Illustration featuring the Dubai skyline, a robot and a rocket" loading="lazy" decoding="async">
+                            <img class="preview-photo preview-photo--story" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
+                            <a href="blog-single.html">
+                                <i class="ti-arrow-top-right"></i></a>
+                        </div>
+                        <div class="content">
+                            <span>News V2 / December 12, 2022</span>
+                            <h3><a href="blog-single.html#artwork-format">Choosing the right format for your artwork</a></h3>
+                            <a href="blog-single.html"> <span class="rolling-text">read more</span>
+                                <i class="ti-arrow-top-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Start contact -->
+    <section class="contact-section-s2 section-padding">
+        <div class="container">
+            <div class="contact-wrap">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-12">
+                        <div class="contact-from">
+                            <h3>let’s <span>Work Together</span> </h3>
+                            <p>Tell us what you need to print, how many pieces you need and when you need them.</p>
+                            <form id="form2" onsubmit="return validateForm2()">
+                                <div class="row">
+                                    <div class="col-lg-6 col-12">
+                                        <label>First name</label>
+                                        <input type="text" id="name2" placeholder="Name" required>
+                                    </div>
+                                    <div class="col-lg-6 col-12">
+                                        <label>Email address</label>
+                                        <input type="email" id="email2" placeholder="example@example.com" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label>Service Type</label>
+                                        <select id="serviceType" required>
+                                            <option value="">Select a Service</option>
+                                            <option value="Business &amp; Paper Printing">Business &amp; Paper Printing</option>
+                                            <option value="Banners &amp; Signage">Banners &amp; Signage</option>
+                                            <option value="Vinyl &amp; Surface Graphics">Vinyl &amp; Surface Graphics</option>
+                                            <option value="Event, Retail &amp; Custom Printing">Event, Retail &amp; Custom Printing</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit">SEND MESSAGE</button>
+                                        <div id="message2" class="message"></div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-image">
+                    <div class="shape">
+                        <svg width="1067" height="1136" viewBox="0 0 1067 1136" fill="none">
+                            <g opacity="0.45" filter="url(#filter0_f_373_1379)">
+                                <rect width="610.839" height="610.216"
+                                    transform="matrix(0.972706 0.23204 0.23204 -0.972706 200.078 793.561)"
+                                    fill="#BAE900" />
+                            </g>
+                            <defs>
+                                <filter id="filter0_f_373_1379" x="0.078125" y="0" width="1135.76" height="1135.3"
+                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                    <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+                                    <feGaussianBlur stdDeviation="100" result="effect1_foregroundBlur_373_1379" />
+                                </filter>
+                            </defs>
+                        </svg>
+
+                    </div>
+                    <div class="round-shape">
+                        <img src="assets/images/contact-round-shape.svg" alt="">
+                    </div>
+                    <div class="image">
+                        <img class="preview-photo preview-photo--contact" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start footer -->
+    <footer class="footer-section-s3 section-padding pb-0">
+        <div class="footer-topbar">
+            <div class="container">
+                <div class="wraper">
+                    <h2 class="scroll-text-animation">
+                        <span>New Creative Ideas</span> <br> send me an e-mail – <span class="color">
+                             info@example.com</span>
+                    </h2>
+                    <a href="contact.html" class="topbar-btn scroll-text-animation btn-wrapper btn-move"
+                        data-animation="fade_from_bottom">contact
+                        <br>
+                        me
+                        <div class="shape">
+                            <svg width="175" height="175" viewBox="0 0 175 175" fill="none">
+                                <path
+                                    d="M170.958 94.709L163.805 99.1067C162.849 99.6835 162.018 100.455 161.364 101.371C160.709 102.288 160.244 103.333 159.997 104.44C159.75 105.547 159.726 106.694 159.927 107.811C160.128 108.928 160.55 109.992 161.166 110.936L165.736 118.061C166.534 119.271 167.009 120.674 167.112 122.13C167.216 123.586 166.944 125.044 166.325 126.36C165.706 127.675 164.761 128.801 163.584 129.626C162.406 130.45 161.038 130.945 159.616 131.06L151.334 131.825C150.228 131.92 149.151 132.245 148.172 132.78C147.192 133.316 146.329 134.05 145.636 134.939C144.944 135.828 144.436 136.851 144.143 137.948C143.852 139.044 143.781 140.19 143.937 141.316L145.038 149.764C145.246 151.207 145.08 152.682 144.557 154.04C144.034 155.398 143.173 156.593 142.058 157.503C140.943 158.415 139.615 159.011 138.205 159.232C136.795 159.454 135.353 159.294 134.022 158.767L126.203 155.79C125.167 155.385 124.061 155.202 122.954 155.25C121.845 155.299 120.759 155.577 119.76 156.07C118.761 156.562 117.87 157.258 117.142 158.113C116.415 158.97 115.865 159.969 115.528 161.05L112.93 169.149C112.504 170.541 111.729 171.793 110.682 172.783C109.635 173.773 108.353 174.464 106.964 174.79C105.575 175.115 104.127 175.062 102.764 174.636C101.401 174.211 100.17 173.427 99.195 172.364L93.4297 166.213C92.6666 165.387 91.747 164.73 90.7278 164.28C89.7086 163.831 88.61 163.599 87.5 163.599C86.39 163.599 85.2914 163.831 84.2722 164.28C83.253 164.73 82.3335 165.387 81.5703 166.213L75.8046 172.364C74.8294 173.427 73.5992 174.211 72.2362 174.636C70.8731 175.062 69.4251 175.115 68.0359 174.79C66.6467 174.464 65.3648 173.773 64.318 172.783C63.2713 171.793 62.4962 170.541 62.0697 169.149L59.472 161.05C59.1344 159.969 58.5851 158.97 57.8574 158.113C57.1299 157.258 56.2392 156.562 55.2402 156.07C54.2412 155.577 53.1545 155.299 52.0466 155.25C50.9388 155.202 49.8332 155.385 48.7969 155.79L40.9774 158.767C39.647 159.294 38.2049 159.454 36.795 159.232C35.3852 159.011 34.0566 158.415 32.9421 157.503C31.8276 156.593 30.9659 155.398 30.443 154.04C29.9201 152.682 29.7542 151.207 29.9619 149.764L31.0636 141.316C31.2192 140.19 31.1487 139.044 30.8564 137.948C30.564 136.851 30.0559 135.828 29.3633 134.939C28.6708 134.05 27.8081 133.316 26.8284 132.78C25.8487 132.245 24.7725 131.92 23.6657 131.825L15.3837 131.045C13.9615 130.931 12.5937 130.437 11.4165 129.612C10.2393 128.787 9.29396 127.661 8.67473 126.345C8.05556 125.03 7.78415 123.572 7.88757 122.116C7.99099 120.66 8.46554 119.257 9.26406 118.047L13.8335 110.936C14.45 109.992 14.8714 108.928 15.0726 107.811C15.2738 106.694 15.2502 105.547 15.0033 104.44C14.7562 103.333 14.2911 102.288 13.6363 101.371C12.9815 100.455 12.1508 99.6835 11.1951 99.1067L4.04189 94.709C2.81176 93.9726 1.79148 92.9201 1.08235 91.6554C0.373226 90.3907 0 88.9583 0 87.5C0 86.0416 0.373226 84.6093 1.08235 83.3446C1.79148 82.0798 2.81176 81.0274 4.04189 80.2912L11.1951 75.8934C12.1508 75.3161 12.9815 74.5455 13.6363 73.6285C14.2911 72.7114 14.7562 71.6674 15.0033 70.5601C15.2502 69.4528 15.2738 68.3059 15.0726 67.189C14.8714 66.0721 14.45 65.0086 13.8335 64.0642L9.26406 56.939C8.46554 55.7292 7.99099 54.3264 7.88757 52.8703C7.78415 51.4143 8.05556 49.9558 8.67473 48.6406C9.29396 47.3253 10.2393 46.1991 11.4165 45.3744C12.5937 44.5498 13.9615 44.0555 15.3837 43.9406L23.6657 43.1752C24.7725 43.0803 25.8487 42.7552 26.8284 42.2197C27.8081 41.6843 28.6708 40.9498 29.3633 40.0612C30.0559 39.1726 30.564 38.1489 30.8564 37.0523C31.1487 35.9557 31.2192 34.8097 31.0636 33.6843L29.9619 25.2367C29.7542 23.7925 29.9201 22.3178 30.443 20.9597C30.9659 19.6016 31.8276 18.4076 32.9421 17.4965C34.0566 16.5855 35.3852 15.9892 36.795 15.7675C38.2049 15.5457 39.647 15.7062 40.9774 16.2326L48.7969 19.2106C49.8332 19.6144 50.9388 19.798 52.0466 19.7499C53.1545 19.7017 54.2412 19.4226 55.2402 18.9304C56.2392 18.438 57.1299 17.7426 57.8574 16.8864C58.5851 16.0301 59.1344 15.031 59.472 13.9501L62.0697 5.85082C62.4962 4.45935 63.2713 3.20631 64.318 2.21671C65.3648 1.22711 66.6467 0.535215 68.0359 0.21007C69.4251 -0.115073 70.8731 -0.0619415 72.2362 0.363643C73.5992 0.789229 74.8294 1.57259 75.8046 2.63598L81.5703 8.78702C82.3335 9.61252 83.253 10.2702 84.2722 10.7196C85.2914 11.169 86.39 11.4008 87.5 11.4008C88.61 11.4008 89.7086 11.169 90.7278 10.7196C91.747 10.2702 92.6666 9.61252 93.4297 8.78702L99.195 2.63598C100.17 1.57259 101.401 0.789229 102.764 0.363643C104.127 -0.0619415 105.575 -0.115073 106.964 0.21007C108.353 0.535215 109.635 1.22711 110.682 2.21671C111.729 3.20631 112.504 4.45935 112.93 5.85082L115.528 13.9501C115.865 15.031 116.415 16.0301 117.142 16.8864C117.87 17.7426 118.761 18.438 119.76 18.9304C120.759 19.4226 121.845 19.7017 122.954 19.7499C124.061 19.798 125.167 19.6144 126.203 19.2106L134.022 16.2326C135.353 15.7062 136.795 15.5457 138.205 15.7675C139.615 15.9892 140.943 16.5855 142.058 17.4965C143.173 18.4076 144.034 19.6016 144.557 20.9597C145.08 22.3178 145.246 23.7925 145.038 25.2367L143.937 33.6843C143.781 34.8097 143.852 35.9557 144.143 37.0523C144.436 38.1489 144.944 39.1726 145.636 40.0612C146.329 40.9498 147.192 41.6843 148.172 42.2197C149.151 42.7552 150.228 43.0803 151.334 43.1752L159.616 43.9546C161.038 44.0694 162.406 44.5637 163.584 45.3884C164.761 46.213 165.706 47.3393 166.325 48.6545C166.944 49.9697 167.216 51.4282 167.112 52.8843C167.009 54.3403 166.534 55.7432 165.736 56.9529L161.166 64.0642C160.55 65.0086 160.128 66.0721 159.927 67.189C159.726 68.3059 159.75 69.4528 159.997 70.5601C160.244 71.6674 160.709 72.7114 161.364 73.6285C162.018 74.5455 162.849 75.3161 163.805 75.8934L170.958 80.2912C172.188 81.0274 173.209 82.0798 173.918 83.3446C174.627 84.6093 175 86.0416 175 87.5C175 88.9583 174.627 90.3907 173.918 91.6554C173.209 92.9201 172.188 93.9726 170.958 94.709Z"
+                                    fill="#BAE900" />
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer">
+                <div class="item widget-newsletter fade_bottom">
+                    <a href="Home.html" class="logo brand-home mb-3"><span class="perfect-choice-logo" role="img" aria-label="Perfect Choice — Stand, Fabrication, Events"></span></a>
+                    <h2 class="title">NEWSLETTER</h2>
+                    <div class="newsletter">
+                        <form class="form-fild">
+                            <input class="fild" type="email" placeholder="Get News & Updates">
+                            <button type="submit">
+                                <img src="assets/images/widget-search-btn.svg" alt="">
+                            </button>
+                            <div class="terms">
+                                <input type="checkbox" id="checkbox" class="checkbox-input">
+                                <label for="checkbox" class="checkbox-label">
+                                    <span class="custom-checkbox"></span>I agree to all your terms
+                                    and policies</label>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+                <div class="item fade_bottom">
+                    <h2 class="title">Quick Link</h2>
+                    <ul>
+                        <li><a href="about.html">About Company</a></li>
+                        <li><a href="project.html#project-details">Case Study</a></li>
+                        <li><a href="service.html">Our Services</a></li>
+                        <li><a href="blog.html">Our Blogs</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="item fade_bottom">
+                    <h2 class="title">Contact info</h2>
+                    <ul>
+                        <li>Share your artwork and quantities</li>
+                        <li><a href="contact.html">Request a quote</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        <div class="footer-lower fade_bottom">
+            <div class="container">
+                <div class="row align-items-center g-0">
+                    <div class="col-lg-5 col-12">
+                        <p class="copyright">Copyright &copy; Perfect Choice. All rights reserved.</p>
+                    </div>
+                    <div class="col-lg-3 col-12 text-center">
+                        <p>Digital printing &amp; displays</p>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <ul class="widget-social">
+                            <li><a href="#"><i class="ti-facebook"></i></a></li>
+                            <li><a href="#"><i class="ti-twitter-alt"></i></a></li>
+                            <li><a href="#"><i class="ti-instagram"></i></a></li>
+                            <li><a href="#"><i class="ti-linkedin"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="f-shape">
+            <img src="assets/images/f-shape.png" alt="">
+        </div>
+    </footer>
+
+
+    <!-- end of page-wrapper -->
+
+
+    <!-- All JavaScript files
+    ================================================== -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/home-banner.js" defer></script>
+    <!-- Plugins for this template -->
+    <script src="assets/js/jquery-plugin-collection.js"></script>
+    <script src="assets/js/gsap.js"></script>
+    <script src="assets/js/gsap-scroll-smoother.js"></script>
+    <script src="assets/js/SmoothScroll.js"></script>
+    <script src="assets/js/gsap-scroll-trigger.js"></script>
+    <script src="assets/js/gsap-split-text.js"></script>
+    <script src="assets/js/simpleParallax.js"></script>
+    <!-- Custom script for this template -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/gsap-script.js"></script>
+</body>
+
+</html>

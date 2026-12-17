@@ -1,0 +1,147 @@
+/* Display the horizontal lockup from the supplied 794 × 1123 artwork. */
+.perfect-choice-logo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 456 / 132;
+    border-radius: .25rem;
+    background: #fdfdfd url("../images/perfect-choice-brand.png") no-repeat 54.73% 51.46% / 174.12% auto;
+}
+.wpo-site-header .navbar-header .navbar-brand {
+    width: clamp(7rem, 14vw, 11rem);
+    max-width: 100%;
+}
+.wpo-site-header .navbar-brand .perfect-choice-logo {
+    background: transparent url("../images/perfect-choice-navbar.svg") center / contain no-repeat;
+}
+.footer-section .logo.brand-home {
+    display: inline-block;
+    width: 11rem;
+    max-width: 100%;
+}
+.print-services {
+    background: #f6f5fa;
+    color: #1c254d;
+}
+.print-services h1,
+.print-services h2,
+.print-services h3 {
+    color: inherit;
+}
+.print-services__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: clamp(1.5rem, 4vw, 3rem);
+}
+.print-services__header h1,
+.print-services__header h2 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3.75rem);
+    line-height: 1.1;
+}
+.print-services__header p {
+    margin: .75rem 0 0;
+}
+.print-services__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+.print-services__group {
+    padding: clamp(1.15rem, 3vw, 2rem);
+    border: 1px solid #dedfea;
+    border-top: .2rem solid #ef573c;
+    border-radius: .65rem;
+    background: #fff;
+    scroll-margin-top: 7rem;
+}
+.print-services__group h2,
+.print-services__group h3 {
+    margin: 0 0 .6rem;
+    font-size: clamp(1.25rem, 2vw, 1.65rem);
+}
+.print-services__group a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+.print-services__group a:hover {
+    color: #a83220;
+}
+.print-services__group p {
+    margin: 0;
+    color: #414966;
+}
+.print-services__group ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    list-style: disc;
+    color: #414966;
+}
+.print-services__group li + li {
+    margin-top: .35rem;
+}
+
+.preview-photo {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.preview-photo--wide { aspect-ratio: 3 / 1; }
+.preview-photo--story { aspect-ratio: 16 / 9; }
+.preview-photo--gallery { aspect-ratio: 1; }
+.preview-photo--gallery-wide { aspect-ratio: 16 / 11; }
+.preview-photo--portfolio { aspect-ratio: 24 / 25; }
+.preview-photo--case { aspect-ratio: 4 / 3; }
+.preview-photo--portrait { aspect-ratio: 3 / 4; }
+.preview-photo--partner { aspect-ratio: 12 / 5; }
+.preview-photo--thumbnail { aspect-ratio: 1; }
+
+.print-services__group .preview-photo--service {
+    aspect-ratio: 2 / 1;
+    margin-bottom: 1rem;
+    border-radius: .35rem;
+}
+
+.contact-section-s2 .contact-image:has(.preview-photo) {
+    width: clamp(18rem, 32vw, 35rem);
+    right: 2%;
+    bottom: 8%;
+    transform: none;
+}
+
+.preview-photo--contact {
+    aspect-ratio: 4 / 5;
+    border-radius: .65rem;
+}
+
+.blog-sidebar .wpo-contact-widget {
+    background-image: url("../images/slider/uae-national-day.jpg");
+}
+
+.fanfuct-section,
+.team-section-s3,
+.testimonial-section-s2 {
+    background: linear-gradient(#fffef5ed, #fffef5ed), url("../images/slider/home-featured.webp") center / cover;
+}
+
+.team-section-s3 {
+    background-image: linear-gradient(#fffef5ed, #fffef5ed), url("../images/slider/uae-national-day.jpg");
+}
+
+.about-wraper h2 + .about-preview-photo {
+    max-width: 55rem;
+    margin-inline: auto;
+    margin-bottom: 1.5rem;
+    border-radius: .65rem;
+}
+
+@media (max-width: 575px) {
+    .print-services__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
