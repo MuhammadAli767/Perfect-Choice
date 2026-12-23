@@ -7,8 +7,8 @@
     background: #fdfdfd url("../images/perfect-choice-brand.png") no-repeat 54.73% 51.46% / 174.12% auto;
 }
 .wpo-site-header .navbar-header .navbar-brand {
-    width: clamp(7rem, 14vw, 11rem);
-    max-width: 100%;
+    display: block;
+    margin: 0;
 }
 .wpo-site-header .navbar-brand .perfect-choice-logo {
     background: transparent url("../images/perfect-choice-navbar.svg") center / contain no-repeat;
