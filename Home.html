@@ -71,14 +71,14 @@
             text-shadow: 0 1px 3px #08192d, 0 2px 12px rgb(8 25 45 / 65%);
         }
         .home-banner__content h1 {
+            max-width: 54rem;
             margin: 0 0 1rem;
             color: #fff;
-            font-size: clamp(2rem, 5.2vw, 5.5rem);
+            font-size: clamp(1.625rem, 3.6vw, 3.5rem);
             font-weight: 700;
-            line-height: 1;
+            line-height: 1.12;
         }
         .home-banner__content h1 span {
-            display: block;
             color: #bae900;
         }
         .home-banner__details {
@@ -87,11 +87,12 @@
             gap: .75rem;
         }
         .home-banner__details p {
-            max-width: 32rem;
+            max-width: 39rem;
             margin: 0;
             color: #fff;
             font-size: clamp(1rem, 1.65vw, 1.25rem);
             font-weight: 600;
+            line-height: 1.4;
         }
         .home-banner__about {
             display: inline-grid;
@@ -167,6 +168,17 @@
             }
             .home-banner .carousel-item {
                 height: max(23rem, calc(27.5vw + 12rem));
+            }
+            .home-banner .home-banner__featured {
+                height: auto;
+            }
+            .home-banner__featured .home-banner__image {
+                position: absolute;
+                inset: 0;
+            }
+            .home-banner__content {
+                position: relative;
+                min-height: max(23rem, calc(27.5vw + 12rem));
             }
             .home-banner__project .home-banner__image {
                 height: 27.5vw;
@@ -277,12 +289,12 @@
                         alt="Illustration of children, Dubai's skyline, a robot and a rocket">
                 </div>
                 <div class="home-banner__content container">
-                    <h1>Print that <span>brings brands to life</span></h1>
+                    <h1>The beauty of the UAE lies in its commitment to progress and unity, <span>let's keep striving for a brighter future</span></h1>
                     <div class="home-banner__details">
                         <a href="about.html" class="home-banner__about" aria-label="About our agency">
                             <i class="ti-arrow-top-right" aria-hidden="true"></i>
                         </a>
-                        <p>Digital printing, signage and branded displays for businesses, retail spaces and events.</p>
+                        <p>Aligned with the UAE's vision of progress, Perfect Choice transforms ideas into impactful solutions through creativity, technology and innovation</p>
                     </div>
                 </div>
             </div>
