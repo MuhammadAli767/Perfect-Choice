@@ -36,7 +36,11 @@
         .home-banner .carousel-item {
             height: max(23rem, 47.0625vw);
         }
-        .home-banner .carousel-item img {
+        .home-banner__image {
+            position: relative;
+            height: 100%;
+        }
+        .home-banner__image img {
             display: block;
             width: 100%;
             height: 100%;
@@ -47,7 +51,7 @@
             object-fit: cover;
             object-position: 58% center;
         }
-        .home-banner__featured::before {
+        .home-banner__image::after {
             position: absolute;
             inset: 0;
             background: linear-gradient(to bottom, transparent 35%, rgb(8 25 45 / 32%) 62%, rgb(8 25 45 / 78%) 100%);
@@ -61,6 +65,9 @@
             align-items: flex-start;
             justify-content: flex-end;
             padding-block: 1rem clamp(4rem, 5vw, 5rem);
+        }
+        .home-banner__content,
+        .home-banner__project-caption {
             text-shadow: 0 1px 3px #08192d, 0 2px 12px rgb(8 25 45 / 65%);
         }
         .home-banner__content h1 {
@@ -113,16 +120,6 @@
         .home-banner .carousel-control-next {
             left: 4rem;
         }
-        .home-banner__project::before {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 64%;
-            height: 51%;
-            background: linear-gradient(to top, #08192d 86%, transparent);
-            mask-image: linear-gradient(to right, #000 76%, transparent);
-            content: "";
-        }
         .home-banner__project-caption {
             position: absolute;
             right: 48%;
@@ -157,6 +154,7 @@
             border-radius: 50%;
             background: #e65332;
             color: #fff;
+            text-shadow: none;
         }
         .home-banner__service-link:hover,
         .home-banner__service-link:focus-visible {
@@ -164,18 +162,17 @@
             color: #08192d;
         }
         @media (max-width: 767px) {
-            .home-banner__featured::before {
+            .home-banner__image::after {
                 background: linear-gradient(to bottom, transparent 22%, rgb(8 25 45 / 43%) 58%, rgb(8 25 45 / 82%) 100%);
             }
             .home-banner .carousel-item {
                 height: max(23rem, calc(27.5vw + 12rem));
             }
-            .home-banner .home-banner__project img {
+            .home-banner__project .home-banner__image {
                 height: 27.5vw;
-                object-fit: cover;
             }
-            .home-banner__project::before {
-                display: none;
+            .home-banner__project .home-banner__image img {
+                object-fit: cover;
             }
             .home-banner__project-caption {
                 position: static;
@@ -275,8 +272,10 @@
     <div id="home-banner" class="home-banner carousel slide" role="region" aria-label="Homepage banner">
         <div class="carousel-inner">
             <div class="carousel-item home-banner__featured active" data-bs-interval="9000">
-                <img src="assets/images/slider/home-featured.webp" width="2560" height="1204" fetchpriority="high"
-                    alt="Illustration of children, Dubai's skyline, a robot and a rocket">
+                <div class="home-banner__image">
+                    <img src="assets/images/slider/home-featured.webp" width="2560" height="1204" fetchpriority="high"
+                        alt="Illustration of children, Dubai's skyline, a robot and a rocket">
+                </div>
                 <div class="home-banner__content container">
                     <h1>Print that <span>brings brands to life</span></h1>
                     <div class="home-banner__details">
@@ -288,8 +287,10 @@
                 </div>
             </div>
             <div class="carousel-item home-banner__project" data-bs-interval="4000">
-                <img src="assets/images/slider/gulf-giants-packaging.jpg" width="1600" height="753"
-                    alt="Gulf Giants Season 3 Squad Edition gift box and branded merchandise">
+                <div class="home-banner__image">
+                    <img src="assets/images/slider/gulf-giants-packaging.jpg" width="1600" height="753"
+                        alt="Gulf Giants Season 3 Squad Edition gift box and branded merchandise">
+                </div>
                 <div class="home-banner__project-caption">
                     <h2>Gulf Giants Season 3 Packaging</h2>
                     <div class="home-banner__project-details">
@@ -302,8 +303,10 @@
                 </div>
             </div>
             <div class="carousel-item home-banner__project" data-bs-interval="4000">
-                <img src="assets/images/slider/uae-national-day.jpg" width="1600" height="753"
-                    alt="Exhibition displays and graphics for the UAE National Day event">
+                <div class="home-banner__image">
+                    <img src="assets/images/slider/uae-national-day.jpg" width="1600" height="753"
+                        alt="Exhibition displays and graphics for the UAE National Day event">
+                </div>
                 <div class="home-banner__project-caption">
                     <h2>UAE National Day Event</h2>
                     <div class="home-banner__project-details">
