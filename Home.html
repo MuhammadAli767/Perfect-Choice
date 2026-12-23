@@ -50,7 +50,7 @@
         .home-banner__featured::before {
             position: absolute;
             inset: 0;
-            background: linear-gradient(90deg, rgba(8, 25, 45, .94), rgba(8, 25, 45, .72) 38%, rgba(8, 25, 45, .16) 80%);
+            background: linear-gradient(to bottom, transparent 35%, rgb(8 25 45 / 32%) 62%, rgb(8 25 45 / 78%) 100%);
             content: "";
         }
         .home-banner__content {
@@ -59,13 +59,14 @@
             display: flex;
             flex-direction: column;
             align-items: flex-start;
-            justify-content: center;
-            padding-block: 1rem 4rem;
+            justify-content: flex-end;
+            padding-block: 1rem clamp(4rem, 5vw, 5rem);
+            text-shadow: 0 1px 3px #08192d, 0 2px 12px rgb(8 25 45 / 65%);
         }
         .home-banner__content h1 {
             margin: 0 0 1rem;
             color: #fff;
-            font-size: clamp(2.25rem, 6.5vw, 7rem);
+            font-size: clamp(2rem, 5.2vw, 5.5rem);
             font-weight: 700;
             line-height: 1;
         }
@@ -73,21 +74,28 @@
             display: block;
             color: #bae900;
         }
-        .home-banner__content p {
+        .home-banner__details {
+            display: flex;
+            align-items: center;
+            gap: .75rem;
+        }
+        .home-banner__details p {
             max-width: 32rem;
-            margin-bottom: 1.25rem;
+            margin: 0;
             color: #fff;
             font-size: clamp(1rem, 1.65vw, 1.25rem);
             font-weight: 600;
         }
         .home-banner__about {
             display: inline-grid;
+            flex: 0 0 auto;
             width: 3rem;
             height: 3rem;
             place-items: center;
             border-radius: 50%;
             background: #bae900;
             color: #08192d;
+            text-shadow: none;
         }
         .home-banner__about:hover {
             background: #fff;
@@ -157,7 +165,7 @@
         }
         @media (max-width: 767px) {
             .home-banner__featured::before {
-                background: rgba(8, 25, 45, .72);
+                background: linear-gradient(to bottom, transparent 22%, rgb(8 25 45 / 43%) 58%, rgb(8 25 45 / 82%) 100%);
             }
             .home-banner .carousel-item {
                 height: max(23rem, calc(27.5vw + 12rem));
@@ -249,7 +257,7 @@
                         </div>
                         <div class="col-lg-5 col-md-3 col-2">
                             <div class="header-right">
-                                <span class="location">Print, signage &amp; events</span>
+                                <span class="location"><strong>Perfect Choice for your Brand</strong></span>
                                 <div class="close-form">
                                     <a class="theme-btn" href="contact.html"><span> Contact us</span>
                                         <i class="ti-arrow-top-right"></i></a>
@@ -271,10 +279,12 @@
                     alt="Illustration of children, Dubai's skyline, a robot and a rocket">
                 <div class="home-banner__content container">
                     <h1>Print that <span>brings brands to life</span></h1>
-                    <p>Digital printing, signage and branded displays for businesses, retail spaces and events.</p>
-                    <a href="about.html" class="home-banner__about" aria-label="About our agency">
-                        <i class="ti-arrow-top-right" aria-hidden="true"></i>
-                    </a>
+                    <div class="home-banner__details">
+                        <a href="about.html" class="home-banner__about" aria-label="About our agency">
+                            <i class="ti-arrow-top-right" aria-hidden="true"></i>
+                        </a>
+                        <p>Digital printing, signage and branded displays for businesses, retail spaces and events.</p>
+                    </div>
                 </div>
             </div>
             <div class="carousel-item home-banner__project" data-bs-interval="4000">
