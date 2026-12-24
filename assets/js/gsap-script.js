@@ -30,7 +30,7 @@
 
 
 $(function () {
-    let splitTextLines = gsap.utils.toArray(".splittext-line");
+    const splitTextLines = gsap.utils.toArray(".splittext-line:not(.site-footer *)");
     splitTextLines.forEach((splitTextLine) => {
         const tl = gsap.timeline({
             scrollTrigger: {
@@ -148,40 +148,58 @@ function scroll_animations() {
 }
 scroll_animations();
 
-let device_width = window.innerWidth;
+const fadeItems = gsap.utils.toArray(".fade_bottom:not(.site-footer *)");
 
-gsap.set(".fade_bottom", { y: 30, opacity: 0 });
+if (fadeItems.length) {
+    gsap.set(fadeItems, { y: 30, opacity: 0 });
 
-if (device_width < 1023) {
-    const fadeArray = gsap.utils.toArray(".fade_bottom");
-    fadeArray.forEach((item, i) => {
-        let fadeTl = gsap.timeline({
-            scrollTrigger: {
-                trigger: item,
-                start: "top center+=200",
-            }
+    if (window.innerWidth < 1023) {
+        fadeItems.forEach((item) => {
+            gsap.to(item, {
+                scrollTrigger: {
+                    trigger: item,
+                    start: "top center+=200",
+                },
+                y: 0,
+                opacity: 1,
+                ease: "power2.out",
+                duration: 1.5,
+            });
         });
-        fadeTl.to(item, {
+    } else {
+        gsap.to(fadeItems, {
+            scrollTrigger: {
+                trigger: fadeItems[0],
+                start: "top center+=300",
+                markers: false,
+            },
             y: 0,
             opacity: 1,
             ease: "power2.out",
-            duration: 1.5,
+            duration: 1,
+            stagger: {
+                each: 0.2,
+            },
         });
-    });
-} else {
-    gsap.to(".fade_bottom", {
-        scrollTrigger: {
-            trigger: ".fade_bottom",
-            start: "top center+=300",
-            markers: false,
-        },
-        y: 0,
-        opacity: 1,
-        ease: "power2.out",
-        duration: 1,
-        stagger: {
-            each: 0.2,
-        },
+    }
+}
+
+const siteFooter = document.querySelector(".site-footer");
+if (siteFooter) {
+    const footerMotion = gsap.matchMedia();
+    footerMotion.add("(prefers-reduced-motion: no-preference)", () => {
+        gsap.from(siteFooter.querySelectorAll(".splittext-line, .fade_bottom"), {
+            y: 16,
+            duration: 0.65,
+            stagger: 0.08,
+            ease: "power2.out",
+            immediateRender: false,
+            scrollTrigger: {
+                trigger: siteFooter,
+                start: "clamp(top 90%)",
+                once: true,
+            },
+        });
     });
 }
 
@@ -333,8 +351,3 @@ all_btn.forEach((btn, i) => {
         });
     });
 });
-
-
-
-
- 

@@ -109,132 +109,134 @@
     </header>
     <!-- end of header -->
 
-    <!-- Digital printing services -->
-    <section id="service-details" class="print-services section-padding">
-        <div class="container">
-            <div class="print-services__header">
-                <div>
-                    <h1>Digital Printing Solutions</h1>
-                    <p>Print for everyday business, retail displays and events. Choose a category to explore the options.</p>
+    <main class="services-page">
+        <section class="services-hero" aria-labelledby="services-title">
+            <div class="services-hero__backdrop" aria-hidden="true"></div>
+            <div class="container services-hero__layout" data-service-parallax>
+                <div class="services-hero__copy">
+                    <h1 id="services-title">Print &amp; display <span>for your brand.</span></h1>
+                    <p>From business cards and bespoke packaging to exhibition graphics and retail signage, we help you choose the right format, material and finish for your project.</p>
+                    <div class="services-actions">
+                        <a class="services-button" href="#service-details">Explore services <i class="ti-arrow-down" aria-hidden="true"></i></a>
+                        <a class="services-text-link" href="#service-enquiry">Discuss your project <i class="ti-arrow-top-right" aria-hidden="true"></i></a>
+                    </div>
                 </div>
-                <a href="contact.html" class="theme-btn">Contact us <i class="ti-arrow-top-right" aria-hidden="true"></i></a>
+                <div class="services-hero__placeholder">Image</div>
             </div>
-            <div class="print-services__grid">
-                <article class="print-services__group" id="paper-printing">
-                    <img class="preview-photo preview-photo--service" src="assets/images/slider/home-featured.webp" alt="Illustration featuring the Dubai skyline, a robot and a rocket" loading="lazy" decoding="async">
-                    <h2>Business &amp; Paper Printing</h2>
-                    <ul>
-                        <li>Business Cards Printing</li>
-                        <li>Flyers &amp; Leaflets Printing</li>
-                        <li>Brochures &amp; Catalogues</li>
-                        <li>Posters &amp; Paper Prints</li>
-                        <li>Booklets &amp; Manuals Printing</li>
-                    </ul>
-                </article>
-                <article class="print-services__group" id="banners-signage">
-                    <img class="preview-photo preview-photo--service" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async">
-                    <h2>Banners &amp; Signage</h2>
-                    <ul>
-                        <li>Roll-Up &amp; X-Banners</li>
-                        <li>Large Format Digital Printing</li>
-                        <li>Indoor &amp; Outdoor Banners</li>
-                        <li>Backlit &amp; Frontlit Prints</li>
-                        <li>Signage Digital Prints</li>
-                    </ul>
-                </article>
-                <article class="print-services__group" id="surface-graphics">
-                    <img class="preview-photo preview-photo--service" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async">
-                    <h2>Vinyl &amp; Surface Graphics</h2>
-                    <ul>
-                        <li>Vinyl Printing &amp; Cutting</li>
-                        <li>Stickers &amp; Labels Printing</li>
-                        <li>Window Graphics &amp; Frosted Films</li>
-                        <li>Wall Graphics &amp; Wallpapers</li>
-                    </ul>
-                </article>
-                <article class="print-services__group" id="event-retail-printing">
-                    <img class="preview-photo preview-photo--service" src="assets/images/slider/gulf-giants-packaging.jpg" alt="Gulf Giants Squad Edition gift box and merchandise" loading="lazy" decoding="async">
-                    <h2>Event, Retail &amp; Custom Printing</h2>
-                    <ul>
-                        <li>Canvas Printing</li>
-                        <li>Photo Printing</li>
-                        <li>Exhibition &amp; Event Graphics</li>
-                        <li>Point of Sale (POS) Displays</li>
-                        <li>Packaging Digital Printing</li>
-                        <li>Personalized &amp; Variable Data Printing</li>
-                    </ul>
-                </article>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Start contact -->
-    <section class="contact-section-s2 section-padding">
-        <div class="container">
-            <div class="contact-wrap">
-                <div class="row align-items-center">
-                    <div class="col-lg-6 col-12">
-                        <div class="contact-from">
-                            <h3>let’s <span>Work Together</span> </h3>
-                            <p>Tell us what you need to print, how many pieces you need and when you need them.</p>
-                            <form id="form2" onsubmit="return validateForm2()">
-                                <div class="row">
-                                    <div class="col-lg-6 col-12">
-                                        <label>First name</label>
-                                        <input type="text" id="name2" placeholder="Name" required>
-                                    </div>
-                                    <div class="col-lg-6 col-12">
-                                        <label>Email address</label>
-                                        <input type="email" id="email2" placeholder="example@example.com" required>
-                                    </div>
-                                    <div class="col-12">
-                                        <label>Service Type</label>
-                                        <select id="serviceType" required>
-                                            <option value="">Select a Service</option>
-                                            <option value="Business &amp; Paper Printing">Business &amp; Paper Printing</option>
-                                            <option value="Banners &amp; Signage">Banners &amp; Signage</option>
-                                            <option value="Vinyl &amp; Surface Graphics">Vinyl &amp; Surface Graphics</option>
-                                            <option value="Event, Retail &amp; Custom Printing">Event, Retail &amp; Custom Printing</option>
-                                        </select>
-                                    </div>
-                                    <div class="col-12">
-                                        <button type="submit">SEND MESSAGE</button>
-                                        <div id="message2" class="message"></div>
-                                    </div>
-                                </div>
-                            </form>
+        <section id="service-details" class="services-catalogue" aria-labelledby="services-catalogue-title">
+            <div class="container" data-service-parallax>
+                <h2 id="services-catalogue-title">What we can make for you</h2>
+                <nav class="services-categories" aria-label="Service categories">
+                    <a href="#paper-printing">Business print</a>
+                    <a href="#banners-signage">Banners &amp; signage</a>
+                    <a href="#surface-graphics">Vinyl &amp; graphics</a>
+                    <a href="#event-retail-printing">Event &amp; retail</a>
+                </nav>
+                <div class="services-cards">
+                    <article id="paper-printing" class="services-card">
+                        <div class="services-media services-card__media">
+                            <img src="assets/images/slider/home-featured.webp" width="2560" height="1204" alt="Colourful illustration featuring Dubai’s skyline" loading="lazy" decoding="async">
+                        </div>
+                        <i class="ti-printer services-card__icon" aria-hidden="true"></i>
+                        <h3>Business &amp; Paper Printing</h3>
+                        <p>Print essentials for client meetings, mailouts and everyday business.</p>
+                        <ul>
+                            <li>Business cards</li>
+                            <li>Flyers &amp; leaflets</li>
+                            <li>Brochures &amp; catalogues</li>
+                            <li>Posters &amp; paper prints</li>
+                            <li>Booklets &amp; manuals</li>
+                        </ul>
+                    </article>
+                    <article id="banners-signage" class="services-card">
+                        <div class="services-media services-card__media">
+                            <img src="assets/images/slider/uae-national-day-clean.jpg" width="1828" height="860" alt="Indoor signage and displays for Eid Al Etihad" loading="lazy" decoding="async">
+                        </div>
+                        <i class="ti-panel services-card__icon" aria-hidden="true"></i>
+                        <h3>Banners &amp; Signage</h3>
+                        <p>Large-format print for events, storefronts and outdoor spaces.</p>
+                        <ul>
+                            <li>Roll-up &amp; X-banners</li>
+                            <li>Large-format digital printing</li>
+                            <li>Indoor &amp; outdoor banners</li>
+                            <li>Backlit &amp; frontlit prints</li>
+                            <li>Digital signage prints</li>
+                        </ul>
+                    </article>
+                    <article id="surface-graphics" class="services-card">
+                        <div class="services-media services-card__media">
+                            <img src="assets/images/slider/uae-national-day-clean.jpg" width="1828" height="860" alt="Printed wall graphics at the Eid Al Etihad exhibition" loading="lazy" decoding="async">
+                        </div>
+                        <i class="ti-layers services-card__icon" aria-hidden="true"></i>
+                        <h3>Vinyl &amp; Surface Graphics</h3>
+                        <p>Custom graphics for walls, windows, glass and products.</p>
+                        <ul>
+                            <li>Vinyl printing &amp; cutting</li>
+                            <li>Stickers &amp; labels</li>
+                            <li>Window graphics &amp; frosted films</li>
+                            <li>Wall graphics &amp; wallpapers</li>
+                        </ul>
+                    </article>
+                    <article id="event-retail-printing" class="services-card">
+                        <div class="services-media services-card__media">
+                            <img src="assets/images/slider/gulf-giants-packaging-clean.jpg" width="1828" height="860" alt="Gulf Giants Squad Edition gift box and branded merchandise" loading="lazy" decoding="async">
+                        </div>
+                        <i class="ti-package services-card__icon" aria-hidden="true"></i>
+                        <h3>Event, Retail &amp; Custom Printing</h3>
+                        <p>Displays, packaging and personalised print for launches and campaigns.</p>
+                        <ul>
+                            <li>Canvas printing</li>
+                            <li>Photo printing</li>
+                            <li>Exhibition &amp; event graphics</li>
+                            <li>Point-of-sale displays</li>
+                            <li>Digital packaging print</li>
+                            <li>Personalised &amp; variable-data printing</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="service-enquiry" class="services-enquiry" aria-labelledby="services-enquiry-title">
+            <div class="container services-enquiry__layout" data-service-parallax>
+                <div>
+                    <h2 id="services-enquiry-title">Tell us what you’re making.</h2>
+                    <p>Have a brief in mind? Start with the size, quantity and date you need it by.</p>
+                    <div class="services-media services-enquiry__media">
+                        <img src="assets/images/slider/uae-national-day-clean.jpg" width="1828" height="860" alt="Exhibition displays and printed graphics for UAE National Day" loading="lazy" decoding="async">
+                    </div>
+                </div>
+                <form id="form2" class="services-form" onsubmit="return validateForm2()">
+                    <h3>Project enquiry</h3>
+                    <div class="services-form__fields">
+                        <div>
+                            <label for="name2">First name</label>
+                            <input type="text" id="name2" autocomplete="given-name" required>
+                        </div>
+                        <div>
+                            <label for="email2">Email address</label>
+                            <input type="email" id="email2" autocomplete="email" required>
+                        </div>
+                        <div class="services-form__service">
+                            <label for="serviceType">Service type</label>
+                            <select id="serviceType" required>
+                                <option value="">Select a service</option>
+                                <option value="Business &amp; Paper Printing">Business &amp; Paper Printing</option>
+                                <option value="Banners &amp; Signage">Banners &amp; Signage</option>
+                                <option value="Vinyl &amp; Surface Graphics">Vinyl &amp; Surface Graphics</option>
+                                <option value="Event, Retail &amp; Custom Printing">Event, Retail &amp; Custom Printing</option>
+                            </select>
                         </div>
                     </div>
-                </div>
-                <div class="contact-image">
-                    <div class="shape">
-                        <svg width="1067" height="1136" viewBox="0 0 1067 1136" fill="none">
-                            <g opacity="0.45" filter="url(#filter0_f_373_1379)">
-                                <rect width="610.839" height="610.216"
-                                    transform="matrix(0.972706 0.23204 0.23204 -0.972706 200.078 793.561)"
-                                    fill="#EC5D3E" />
-                            </g>
-                            <defs>
-                                <filter id="filter0_f_373_1379" x="0.078125" y="0" width="1135.76" height="1135.3"
-                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
-                                    <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
-                                    <feGaussianBlur stdDeviation="100" result="effect1_foregroundBlur_373_1379" />
-                                </filter>
-                            </defs>
-                        </svg>
-
-                    </div>
-                    <div class="round-shape">
-                        <img src="assets/images/contact-round-shape.svg" alt="">
-                    </div>
-                    <div class="image">
-                        <img class="preview-photo preview-photo--contact" src="assets/images/slider/uae-national-day.jpg" alt="" loading="lazy" decoding="async">
-                    </div>
-                </div>
+                    <p class="services-form__note">Preview form. Messages aren’t sent.</p>
+                    <button class="services-button" type="submit">Check enquiry <i class="ti-arrow-top-right" aria-hidden="true"></i></button>
+                    <div id="message2" class="message" role="status"></div>
+                </form>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Start footer -->
     <footer id="site-footer" class="footer-section site-footer section-padding pb-0">
@@ -324,6 +326,7 @@
     <!-- Custom script for this template -->
     <script src="assets/js/script.js"></script>
     <script src="assets/js/gsap-script.js"></script>
+    <script src="assets/js/service-parallax.js" defer></script>
 </body>
 
 </html>

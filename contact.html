@@ -97,7 +97,7 @@
                             <div class="header-right">
                                 <span class="location"><strong>Perfect Choice for your Brand</strong></span>
                                 <div class="close-form">
-                                    <a class="theme-btn" href="contact.html"><span> Contact us</span>
+                                    <a class="theme-btn" href="#quote-enquiry"><span> Contact us</span>
                                         <i class="ti-arrow-top-right"></i></a>
                                 </div>
                             </div>
@@ -111,101 +111,57 @@
 
 
 
-    <!--start of contact-page -->
-    <section class="contact-page section-padding">
-        <div class="container">
-            <div class="office-info">
-                <div class="row">
-                    <div class="col col-lg-4 col-md-6 col-12">
-                        <div class="office-info-item">
-                            <div class="office-info-icon">
-                                <div class="icon">
-                                    <i class="fi flaticon-placeholder"></i>
-                                </div>
-                            </div>
-                            <div class="office-info-text">
-                                <h2>Project location</h2>
-                                <p>Tell us where the print will be delivered or installed.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col col-lg-4 col-md-6 col-12">
-                        <div class="office-info-item active">
-                            <div class="office-info-icon">
-                                <div class="icon">
-                                    <i class="fi flaticon-phone-call"></i>
-                                </div>
-                            </div>
-                            <div class="office-info-text">
-                                <h2>Project timing</h2>
-                                <p>Include your target date or event opening.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col col-lg-4 col-md-6 col-12">
-                        <div class="office-info-item">
-                            <div class="office-info-icon">
-                                <div class="icon">
-                                    <i class="fi flaticon-email"></i>
-                                </div>
-                            </div>
-                            <div class="office-info-text">
-                                <h2>Artwork and sizes</h2>
-                                <p>Share the dimensions, quantities and artwork status in your brief.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    <main class="contact-studio">
+        <section class="contact-studio__hero" aria-labelledby="contact-title">
+            <div class="contact-studio__art">
+                <img src="assets/images/slider/uae-national-day-clean.jpg" width="1828" height="860" alt="Printed graphics and displays at the UAE National Day exhibition" fetchpriority="high" decoding="async">
             </div>
-            <div class="contact-wrap">
-                <div class="row">
-                    <div class="col-lg-6 col-12">
-                        <div class="contact-left">
-                            <h2>Tell us about your project</h2>
-                            <p>Planning a retail display, product launch or exhibition? Share the details below so we can discuss the right print format.</p>
-                            <img class="image preview-photo preview-photo--story" src="assets/images/slider/uae-national-day.jpg" alt="Exhibition graphics for UAE National Day" loading="lazy" decoding="async">
-                        </div>
-                    </div>
-                    <div class="col-lg-6 col-12">
-                        <div class="contact-right">
-                            <div class="title">
-                                <h2>Request a print quote</h2>
-                                <p>Include the product, size, quantity and deadline in your message.</p>
-                            </div>
-                            <form id="form1" class="contact-form" onsubmit="return validateForm3();">
-                                <div class="input-item">
-                                    <input id="name" class="fild" type="text" placeholder="Your Name*">
-                                    <label><i class="flaticon-user"></i></label>
-                                </div>
-                                <div class="input-item">
-                                    <input id="email" class="fild" type="email" placeholder="Email Address*">
-                                    <label><i class="flaticon-email"></i></label>
-                                </div>
-                                <div class="input-item">
-                                    <textarea id="description" class="fild textarea"
-                                        placeholder="Enter Your Message here"></textarea>
-                                    <label><i class="ti-new-window"></i></label>
-                                </div>
-                                <div class="input-item submitbtn">
-                                    <input class="fild" type="submit" value="Get In Touch">
-                                </div>
-                                <div id="message1" class="message" style="display: none;"></div>
-                            </form>
-
-                        </div>
-                    </div>
-                </div>
+            <div class="container contact-studio__intro">
+                <h1 id="contact-title">Let&rsquo;s talk about <span>your project.</span></h1>
+                <p>From a short print run to a full exhibition setup, tell us what you&rsquo;re making and when you need it.</p>
+                <a href="#quote-enquiry" class="contact-studio__button">Request a print quote <i class="ti-arrow-down" aria-hidden="true"></i></a>
             </div>
-        </div>
-    </section>
+        </section>
 
+        <section id="quote-enquiry" class="contact-studio__body" aria-labelledby="quote-title">
+            <div class="container contact-studio__layout">
+                <form id="form1" class="contact-studio__form" onsubmit="return validateForm3();">
+                    <h2 id="quote-title">Request a print quote</h2>
+                    <div class="contact-studio__fields">
+                        <div>
+                            <label for="name">Full name</label>
+                            <input id="name" type="text" autocomplete="name" required>
+                        </div>
+                        <div>
+                            <label for="email">Email address</label>
+                            <input id="email" type="email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <label for="description">Project details</label>
+                    <textarea id="description" rows="5" placeholder="For example, 200 brochures or graphics for a 3-metre exhibition stand." required></textarea>
+                    <div class="contact-studio__submit">
+                        <button class="contact-studio__button" type="submit">Check enquiry <i class="ti-arrow-top-right" aria-hidden="true"></i></button>
+                        <p class="contact-studio__note">Preview only. Messages aren&rsquo;t sent.</p>
+                    </div>
+                    <div id="message1" class="message" role="status" style="display: none;"></div>
+                </form>
 
-    <!--start of map-section -->
-    <section class="map-section">
-        <div class="wpo-map">
-            <img class="preview-photo preview-photo--wide" src="assets/images/slider/home-featured.webp" alt="" loading="lazy" decoding="async">
-        </div>
-    </section>
+                <aside class="contact-studio__guide" aria-labelledby="brief-title">
+                    <div class="contact-studio__brief">
+                        <h2 id="brief-title">What to include in your brief</h2>
+                        <dl>
+                            <dt><i class="ti-location-pin" aria-hidden="true"></i> Delivery or installation</dt>
+                            <dd>Where will the print be delivered or installed?</dd>
+                            <dt><i class="ti-calendar" aria-hidden="true"></i> Target date</dt>
+                            <dd>When do you need it? Include the event date if you have one.</dd>
+                            <dt><i class="ti-ruler-pencil" aria-hidden="true"></i> Size, quantity and artwork</dt>
+                            <dd>Tell us the dimensions, how many you need and whether the artwork is ready.</dd>
+                        </dl>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
 
     <!-- Start footer -->
     <footer id="site-footer" class="footer-section site-footer section-padding pb-0">
@@ -213,7 +169,7 @@
             <div class="container">
                 <div class="wraper">
                     <h2 class="splittext-line">Let’s <span>work</span> together!</h2>
-                    <a href="contact.html" class="theme-btn" aria-label="Contact us">
+                    <a href="#quote-enquiry" class="theme-btn" aria-label="Contact us">
                         <span class="rolling-text" aria-hidden="true">Contact us</span>
                         <i class="ti-arrow-top-right" aria-hidden="true"></i>
                     </a>
@@ -244,7 +200,7 @@
                 <div class="item widget-contact fade_bottom">
                     <h2 class="title">Start a project</h2>
                     <p>Share your project brief, including what you need and when you need it.</p>
-                    <a class="site-footer__quote" href="contact.html">
+                    <a class="site-footer__quote" href="#quote-enquiry">
                         Request a quote online <i class="ti-arrow-top-right" aria-hidden="true"></i>
                     </a>
                     <div class="shape">

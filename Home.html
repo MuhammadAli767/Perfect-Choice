@@ -70,44 +70,26 @@
         .home-banner__project-caption {
             text-shadow: 0 1px 3px #1E2952, 0 2px 12px rgb(30 41 82 / 65%);
         }
+        @font-face {
+            font-family: "Banner Muli";
+            src: url("assets/fonts/text-font/Muli-Bold.woff") format("woff");
+            font-weight: 700;
+            font-display: swap;
+        }
+        .home-banner__content h1,
+        .home-banner__project-caption h2 {
+            font-family: "Gotham", "Banner Muli", sans-serif;
+            font-weight: 700;
+        }
         .home-banner__content h1 {
             max-width: 54rem;
             margin: 0 0 1rem;
             color: #fff;
             font-size: clamp(1.625rem, 3.6vw, 3.5rem);
-            font-weight: 700;
             line-height: 1.12;
         }
         .home-banner__content h1 span {
-            color: #EC5D3E;
-        }
-        .home-banner__details {
-            display: flex;
-            align-items: center;
-            gap: .75rem;
-        }
-        .home-banner__details p {
-            max-width: 39rem;
-            margin: 0;
-            color: #fff;
-            font-size: clamp(1rem, 1.65vw, 1.25rem);
-            font-weight: 600;
-            line-height: 1.4;
-        }
-        .home-banner__about {
-            display: inline-grid;
-            flex: 0 0 auto;
-            width: 3rem;
-            height: 3rem;
-            place-items: center;
-            border-radius: 50%;
-            background: #888DA4;
-            color: #1E2952;
-            text-shadow: none;
-        }
-        .home-banner__about:hover {
-            background: #fff;
-            color: #1E2952;
+            color: #FACA57;
         }
         .home-banner .carousel-control-prev,
         .home-banner .carousel-control-next {
@@ -132,35 +114,7 @@
             margin: 0 0 .75rem;
             color: inherit;
             font-size: clamp(1.5rem, 3.2vw, 3.5rem);
-            font-weight: 700;
             line-height: 1.05;
-        }
-        .home-banner__project-details {
-            display: flex;
-            align-items: center;
-            gap: .75rem;
-        }
-        .home-banner__project-details p {
-            margin: 0;
-            color: inherit;
-            font-size: clamp(.875rem, 1.12vw, 1.125rem);
-            line-height: 1.4;
-        }
-        .home-banner__service-link {
-            display: inline-grid;
-            flex: 0 0 auto;
-            width: clamp(2.75rem, 5vw, 4.5rem);
-            aspect-ratio: 1;
-            place-items: center;
-            border-radius: 50%;
-            background: #e65332;
-            color: #fff;
-            text-shadow: none;
-        }
-        .home-banner__service-link:hover,
-        .home-banner__service-link:focus-visible {
-            background: #fff;
-            color: #1E2952;
         }
         @media (max-width: 767px) {
             .home-banner__image::after {
@@ -290,12 +244,6 @@
                 </div>
                 <div class="home-banner__content container">
                     <h1>The beauty of the UAE lies in its commitment to progress and unity, <span>let's keep striving for a brighter future</span></h1>
-                    <div class="home-banner__details">
-                        <a href="about.html" class="home-banner__about" aria-label="About our agency">
-                            <i class="ti-arrow-top-right" aria-hidden="true"></i>
-                        </a>
-                        <p>Aligned with the UAE's vision of progress, Perfect Choice transforms ideas into impactful solutions through creativity, technology and innovation</p>
-                    </div>
                 </div>
             </div>
             <div class="carousel-item home-banner__project" data-bs-interval="4000">
@@ -304,14 +252,7 @@
                         alt="Gulf Giants Season 3 Squad Edition gift box and branded merchandise">
                 </div>
                 <div class="home-banner__project-caption">
-                    <h2>Gulf Giants – ILT20 Season Squad Edition</h2>
-                    <div class="home-banner__project-details">
-                        <a href="service.html#event-retail-printing" class="home-banner__service-link"
-                            aria-label="Explore packaging printing services">
-                            <i class="ti-arrow-top-right" aria-hidden="true"></i>
-                        </a>
-                        <p>Exclusive Gift Box Branding &amp; Packaging, proudly designed and produced by Perfect Choice.</p>
-                    </div>
+                    <h2>Gulf Giants ILT20 Season Squad Edition</h2>
                 </div>
             </div>
             <div class="carousel-item home-banner__project" data-bs-interval="4000">
@@ -320,14 +261,7 @@
                         alt="Exhibition displays and graphics for the UAE National Day event">
                 </div>
                 <div class="home-banner__project-caption">
-                    <h2>UAE 55th Eid Al Etihad – Knowledge Fund</h2>
-                    <div class="home-banner__project-details">
-                        <a href="service.html#event-retail-printing" class="home-banner__service-link"
-                            aria-label="Explore event graphics and printing services">
-                            <i class="ti-arrow-top-right" aria-hidden="true"></i>
-                        </a>
-                        <p>Successful National Day Event – Event Branding, Creative Design &amp; Production Solutions by Perfect Choice.</p>
-                    </div>
+                    <h2>UAE 55th Eid Al Etihad Knowledge Fund</h2>
                 </div>
             </div>
         </div>
@@ -418,21 +352,13 @@
     </section>
 
     <!-- Start project -->
-    <section class="project-section-s3 section-padding pt-0">
+    <section class="project-section-s3 selected-work-section" aria-labelledby="selected-work-title">
         <div class="container">
-            <div class="title">
-                <div class="left">
-                    <div class="left-content">
-                        <div class="splittext-line">
-                            <h2>Selected Work</h2>
-                        </div>
-                    </div>
-                    <img class="scroll-text-animation" data-animation="fade_from_bottom"
-                        src="assets/images/ab-arrow.png" alt="">
-                </div>
-                <div class="right poort-text poort-in-right">
-                    <h3>A closer look at <span>packaging and event graphics.</span></h3>
-                </div>
+            <div class="selected-work-header">
+                <h2 id="selected-work-title" class="splittext-line">Selected Work</h2>
+                <img class="selected-work-arrow scroll-text-animation" data-animation="fade_from_bottom"
+                    src="assets/images/ab-arrow.png" alt="">
+                <p class="selected-work-intro poort-text poort-in-right">Where creative vision meets exceptional execution. Explore the projects, ideas and brand experiences we've brought to life.</p>
             </div>
         </div>
         <div class="project-wrapper">
@@ -1040,7 +966,7 @@
             <div class="container">
                 <div class="wraper">
                     <h2 class="scroll-text-animation">
-                        <span>New Creative Ideas</span> <br> send me an e-mail – <span class="color">
+                        <span>New Creative Ideas</span> <br> send me an e-mail <span class="color">
                              info@example.com</span>
                     </h2>
                     <a href="contact.html" class="topbar-btn scroll-text-animation btn-wrapper btn-move"
