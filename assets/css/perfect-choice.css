@@ -340,6 +340,7 @@
 
 #portfolio-overview,
 .portfolio-case {
+    overflow-x: clip;
     scroll-margin-top: 7rem;
 }
 
@@ -351,7 +352,7 @@
 }
 
 #portfolio-overview .gallery-container {
-    margin: clamp(1.5rem, 4vw, 3.5rem) calc(-.5 * var(--bs-gutter-x)) 0;
+    margin: clamp(1.5rem, 4vw, 3.5rem) 0 0;
 }
 
 #portfolio-overview .gallery-container .col:nth-child(2) {
