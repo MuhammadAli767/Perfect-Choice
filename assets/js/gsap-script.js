@@ -161,8 +161,8 @@ if (aboutIntro) {
                     scrub: 0.35,
                 },
             })
-                .fromTo(element, { opacity: 0.45, y: 24 }, { opacity: 1, y: 0, duration: 0.32 })
-                .to(element, { opacity: 0.55, y: -14, duration: 0.28 }, 0.72);
+                .fromTo(element, { opacity: 0.8, y: 24 }, { opacity: 1, y: 0, duration: 0.32 })
+                .to(element, { opacity: 0.82, y: -14, duration: 0.16 }, 0.84);
         });
     });
 }
