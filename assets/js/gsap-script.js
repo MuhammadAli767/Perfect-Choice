@@ -148,6 +148,26 @@ function scroll_animations() {
 }
 scroll_animations();
 
+const aboutIntro = document.querySelector('.about-intro');
+if (aboutIntro) {
+    gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+        gsap.from(aboutIntro.querySelectorAll('.about-intro__reveal'), {
+            opacity: 0,
+            y: 14,
+            duration: 0.6,
+            stagger: 0.08,
+            ease: 'power2.out',
+            immediateRender: false,
+            scrollTrigger: {
+                trigger: aboutIntro,
+                start: 'top 85%',
+                end: 'bottom 15%',
+                toggleActions: 'restart none restart none',
+            },
+        });
+    });
+}
+
 
 
 let device_width = window.innerWidth;

@@ -202,29 +202,6 @@
     margin-top: .5rem;
 }
 
-.about-intro__reveal {
-    animation-name: about-intro-fade-up;
-    animation-timing-function: ease-out;
-}
-
-@keyframes about-intro-fade-up {
-    from {
-        opacity: 0;
-        transform: translateY(.875rem);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .about-intro__reveal {
-        animation: none !important;
-        visibility: visible !important;
-    }
-}
-
 @media (max-width: 767px) {
     .about-intro__layout {
         grid-template-columns: 1fr;
