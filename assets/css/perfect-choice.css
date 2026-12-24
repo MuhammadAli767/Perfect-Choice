@@ -18,6 +18,40 @@
     width: 11rem;
     max-width: 100%;
 }
+#print-and-display {
+    scroll-margin-top: 7rem;
+}
+
+#print-and-display .left .left-content p,
+#print-and-display .bottom-content p,
+#print-and-display .funfact-wrap .item p {
+    text-transform: none;
+}
+
+#print-and-display .left .left-content h3 {
+    font-size: clamp(2.25rem, 5vw, 4.5rem);
+    line-height: 1.1;
+}
+
+#print-and-display .left .left-content h3 span {
+    display: block;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+#print-and-display .funfact-wrap .item {
+    padding-inline: clamp(1rem, 2.5vw, 2rem);
+}
+
+#print-and-display .funfact-wrap .item h2 {
+    font-size: clamp(1.4rem, 3.3vw, 2.75rem);
+    font-weight: 700;
+}
+
+#print-and-display .funfact-wrap .item p {
+    font-size: clamp(.875rem, 1.4vw, 1.125rem);
+    line-height: 1.45;
+}
+
 .print-services {
     background: #f6f5fa;
     color: #1c254d;
