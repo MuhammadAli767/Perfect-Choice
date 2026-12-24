@@ -190,6 +190,31 @@
     line-height: 1.05;
 }
 
+.about-intro h2::after {
+    display: block;
+    width: min(13rem, 65%);
+    height: .3rem;
+    margin-top: 1rem;
+    border-radius: 1rem;
+    background-color: #bae900;
+    content: "";
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .about-intro h2 {
+        transform: translateY(calc((.5 - var(--intro-scroll-progress, .5)) * 4rem));
+    }
+
+    .about-intro__copy {
+        transform: translateY(calc((.5 - var(--intro-scroll-progress, .5)) * 2.5rem));
+    }
+
+    .about-intro h2::after {
+        transform: scaleX(calc(.16 + var(--intro-scroll-progress, .5) * .84));
+        transform-origin: left;
+    }
+}
+
 .about-intro__copy p {
     max-width: 39rem;
     margin-bottom: 1rem;

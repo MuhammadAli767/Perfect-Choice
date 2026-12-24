@@ -148,27 +148,6 @@ function scroll_animations() {
 }
 scroll_animations();
 
-const aboutIntro = document.querySelector('.about-intro');
-if (aboutIntro) {
-    gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
-        aboutIntro.querySelectorAll('.about-intro__reveal').forEach((element) => {
-            gsap.timeline({
-                defaults: { ease: 'none' },
-                scrollTrigger: {
-                    trigger: element,
-                    start: 'top 94%',
-                    end: 'bottom 15%',
-                    scrub: 0.35,
-                },
-            })
-                .fromTo(element, { opacity: 0.8, y: 24 }, { opacity: 1, y: 0, duration: 0.32 })
-                .to(element, { opacity: 0.82, y: -14, duration: 0.16 }, 0.84);
-        });
-    });
-}
-
-
-
 let device_width = window.innerWidth;
 
 gsap.set(".fade_bottom", { y: 30, opacity: 0 });
