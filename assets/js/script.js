@@ -613,39 +613,77 @@ function validateForm2() {
 }
 
 
-function validateForm3() {
-    const name = document.getElementById('name').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const description = document.getElementById('description').value.trim();
-    const messageDiv = document.getElementById('message1');
+const contactQuoteForm = document.querySelector('.contact-studio__form');
+if (contactQuoteForm) {
+    const imageInput = contactQuoteForm.querySelector('#contact-images');
+    const imageStatus = contactQuoteForm.querySelector('#contact-images-status');
+    const clearImages = contactQuoteForm.querySelector('#clear-contact-images');
+    const serviceSelect = contactQuoteForm.querySelector('#contact-service');
+    const designReference = contactQuoteForm.querySelector('#contact-design-reference');
+    const feedback = contactQuoteForm.querySelector('#message1');
+    const imageLimit = 5;
 
-
-    messageDiv.style.display = 'none';
-    messageDiv.className = 'message';
-
-
-    if (name === '' || email === '' || description === '') {
-        messageDiv.textContent = 'Please fill in all fields.';
-        messageDiv.classList.add('error');
-        messageDiv.style.display = 'block';
-        return false;
+    function updateDesignReference() {
+        const service = serviceSelect.value;
+        const project = service && service !== 'Not sure yet'
+            ? `Project category: ${service}.`
+            : 'Help me choose between print, signage, surface graphics, packaging and event displays.';
+        const prompt = [
+            'Help me create a visual reference for a Perfect Choice project.',
+            project,
+            'Ask what I want to make, where it will be used, its dimensions, and my preferred style, brand colours and wording.',
+            'Suggest two visual directions. After I choose one, generate a reference image I can attach to my enquiry.'
+        ].join('\n');
+        const url = new URL(designReference.href);
+        url.searchParams.set('q', prompt);
+        designReference.href = url.href;
     }
 
+    function validateContactImages() {
+        const files = Array.from(imageInput.files);
+        let error = '';
 
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailPattern.test(email)) {
-        messageDiv.textContent = 'Please enter a valid email address.';
-        messageDiv.classList.add('error');
-        messageDiv.style.display = 'block';
-        return false;
+        if (files.length > imageLimit) {
+            error = `Choose up to ${imageLimit} images. You selected ${files.length}.`;
+        } else if (files.some((file) => file.type
+            ? !file.type.startsWith('image/')
+            : !/\.(avif|bmp|gif|heic|heif|jpe?g|png|svg|tiff?|webp)$/i.test(file.name))) {
+            error = 'Choose image files only.';
+        }
+
+        imageInput.setCustomValidity(error);
+        imageInput.setAttribute('aria-invalid', String(Boolean(error)));
+        clearImages.hidden = files.length === 0;
+        imageStatus.textContent = error || (files.length ? `${files.length} of ${imageLimit} images selected.` : '');
+        return !error;
     }
 
+    imageInput.addEventListener('change', validateContactImages);
+    serviceSelect.addEventListener('change', updateDesignReference);
+    clearImages.addEventListener('click', () => {
+        imageInput.value = '';
+        validateContactImages();
+        imageInput.focus();
+    });
 
-    messageDiv.textContent = 'This preview form does not send messages.';
-    messageDiv.classList.add('error');
-    messageDiv.style.display = 'block';
+    contactQuoteForm.addEventListener('input', () => { feedback.hidden = true; });
+    contactQuoteForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        if (!validateContactImages() || !contactQuoteForm.checkValidity()) {
+            contactQuoteForm.reportValidity();
+            return;
+        }
 
-    return false;
+        const name = contactQuoteForm.querySelector('#name').value.trim();
+        const description = contactQuoteForm.querySelector('#description').value.trim();
+        feedback.textContent = name && description
+            ? 'Enquiry checked. Nothing was sent from this preview.'
+            : 'Enter your name and a few details about your project.';
+        feedback.hidden = false;
+    });
+    validateContactImages();
+    updateDesignReference();
+    contactQuoteForm.querySelector('button[type="submit"]').disabled = false;
 }
 
 

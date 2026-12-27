@@ -125,25 +125,77 @@
 
         <section id="quote-enquiry" class="contact-studio__body" aria-labelledby="quote-title">
             <div class="container contact-studio__layout">
-                <form id="form1" class="contact-studio__form" onsubmit="return validateForm3();">
-                    <h2 id="quote-title">Request a print quote</h2>
-                    <div class="contact-studio__fields">
-                        <div>
-                            <label for="name">Full name</label>
-                            <input id="name" type="text" autocomplete="name" required>
+                <form id="form1" class="contact-studio__form" aria-labelledby="quote-title">
+                    <div class="contact-studio__form-heading">
+                        <h2 id="quote-title">Request a print quote</h2>
+                    </div>
+                    <div class="contact-studio__form-body">
+                        <fieldset class="contact-studio__group">
+                            <legend>Your contact details</legend>
+                            <div class="contact-studio__fields">
+                                <div class="contact-studio__wide-field">
+                                    <label for="name">Full name</label>
+                                    <input id="name" type="text" autocomplete="name" required>
+                                </div>
+                                <div>
+                                    <label for="email">Email address</label>
+                                    <input id="email" type="email" autocomplete="email" required>
+                                </div>
+                                <div>
+                                    <label for="contact-phone">Phone number (optional)</label>
+                                    <input id="contact-phone" type="tel" autocomplete="tel">
+                                </div>
+                            </div>
+                        </fieldset>
+                        <fieldset class="contact-studio__group">
+                            <legend>Your project brief</legend>
+                            <div class="contact-studio__fields">
+                                <div>
+                                    <label for="contact-service">Service</label>
+                                    <select id="contact-service" required>
+                                        <option value="">Choose a service</option>
+                                        <option>Graphic Design &amp; AI Animation</option>
+                                        <option>Large-Format Printing &amp; Exhibition Stands</option>
+                                        <option>Custom Packaging &amp; Corporate Gifts</option>
+                                        <option>AI Animated Website</option>
+                                        <option>Not sure yet</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="contact-location">Project location (optional)</label>
+                                    <input id="contact-location" type="text" placeholder="City or venue">
+                                </div>
+                                <div class="contact-studio__wide-field">
+                                    <label for="description">Project details</label>
+                                    <textarea id="description" rows="4" placeholder="For example, 200 brochures for an event next month." required></textarea>
+                                </div>
+                            </div>
+                        </fieldset>
+                        <div class="contact-studio__attachments">
+                            <label for="contact-images">Reference images <span>(optional)</span></label>
+                            <p id="contact-images-help">Select up to 5 images in one selection.</p>
+                            <input id="contact-images" type="file" accept="image/*" multiple aria-describedby="contact-images-help contact-images-status">
+                            <div class="contact-studio__attachment-actions">
+                                <p id="contact-images-status" role="status"></p>
+                                <button id="clear-contact-images" type="button" hidden>Clear selection</button>
+                            </div>
                         </div>
-                        <div>
-                            <label for="email">Email address</label>
-                            <input id="email" type="email" autocomplete="email" required>
+                        <div class="contact-studio__submit">
+                            <button class="contact-studio__button" type="submit" disabled>Check enquiry <i class="ti-arrow-top-right" aria-hidden="true"></i></button>
+                            <p class="contact-studio__note">Preview only. Messages and attachments aren&rsquo;t sent.</p>
+                        </div>
+                        <p id="message1" class="contact-studio__feedback" role="status" hidden></p>
+                        <div class="contact-studio__design-reference">
+                            <i class="ti-image" aria-hidden="true"></i>
+                            <div>
+                                <a id="contact-design-reference" href="https://chatgpt.com/?q=Help+me+create+a+visual+reference+for+a+print%2C+signage%2C+packaging%2C+or+display+project.+Ask+for+my+brief+first." target="_blank" rel="noopener noreferrer">
+                                    Create a reference image with ChatGPT <i class="ti-arrow-top-right" aria-hidden="true"></i>
+                                    <span class="visually-hidden"> (opens in a new tab)</span>
+                                </a>
+                                <p>Save your image and attach it to your enquiry.</p>
+                            </div>
                         </div>
                     </div>
-                    <label for="description">Project details</label>
-                    <textarea id="description" rows="5" placeholder="For example, 200 brochures or graphics for a 3-metre exhibition stand." required></textarea>
-                    <div class="contact-studio__submit">
-                        <button class="contact-studio__button" type="submit">Check enquiry <i class="ti-arrow-top-right" aria-hidden="true"></i></button>
-                        <p class="contact-studio__note">Preview only. Messages aren&rsquo;t sent.</p>
-                    </div>
-                    <div id="message1" class="message" role="status" style="display: none;"></div>
                 </form>
 
                 <aside class="contact-studio__guide" aria-labelledby="brief-title">
@@ -181,10 +233,10 @@
                 <div class="item fade_bottom">
                     <h2 class="title">services</h2>
                     <ul>
-                        <li><a href="service.html#paper-printing">Business &amp; Paper Printing</a></li>
-                        <li><a href="service.html#banners-signage">Banners &amp; Signage</a></li>
-                        <li><a href="service.html#surface-graphics">Vinyl &amp; Surface Graphics</a></li>
-                        <li><a href="service.html#event-retail-printing">Event, Retail &amp; Custom Printing</a></li>
+                        <li><a href="service.html#graphic-design-animation">Graphic Design &amp; AI Animation</a></li>
+                        <li><a href="service.html#large-format-exhibition">Large-Format Printing &amp; Exhibition Stands</a></li>
+                        <li><a href="service.html#packaging-corporate-gifts">Custom Packaging &amp; Corporate Gifts</a></li>
+                        <li><a href="service.html#ai-animated-website">AI Animated Website</a></li>
                     </ul>
                 </div>
                 <div class="item fade_bottom">

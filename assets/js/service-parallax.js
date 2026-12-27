@@ -32,13 +32,12 @@
             scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true }
         });
 
-        page.querySelectorAll('.services-media').forEach((frame) => {
-            gsap.fromTo(frame.querySelector('img'), { yPercent: -5, scale: 1.14 }, {
-                yPercent: 5,
-                scale: 1.14,
-                ease: 'none',
-                scrollTrigger: { trigger: frame, start: 'top bottom', end: 'bottom top', scrub: true }
-            });
+        const enquiryMedia = page.querySelector('.services-enquiry__media');
+        gsap.fromTo(enquiryMedia.querySelector('img'), { yPercent: -5, scale: 1.14 }, {
+            yPercent: 5,
+            scale: 1.14,
+            ease: 'none',
+            scrollTrigger: { trigger: enquiryMedia, start: 'top bottom', end: 'bottom top', scrub: true }
         });
     });
 })();
