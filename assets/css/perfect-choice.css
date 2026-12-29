@@ -1256,6 +1256,41 @@
     line-height: 1.6;
 }
 
+#home-services-ticker .swiper-wrapper {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#home-services-ticker .swiper-slide {
+    width: auto;
+    max-width: 100%;
+}
+
+#home-services-ticker a {
+    display: inline-flex;
+    align-items: center;
+    gap: .26em;
+    padding-inline: clamp(1rem, 2.5vw, 2.5rem);
+    color: #1e2952;
+    font-size: clamp(1.5rem, 3.5vw, 3.125rem);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+#home-services-ticker a:is(:hover, :focus-visible) span {
+    text-decoration: underline;
+    text-underline-offset: .12em;
+}
+
+#home-services-ticker i {
+    flex: none;
+    color: #ec5d3e;
+    font-size: .55em;
+    line-height: 1;
+    transform: translateY(.12em);
+}
+
 @media (max-width: 991px) {
     .selected-work-header { grid-template-columns: minmax(0, 1fr); }
     .selected-work-arrow { display: none; }
